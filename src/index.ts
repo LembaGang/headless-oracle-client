@@ -234,7 +234,8 @@ export class OracleClient {
 
   private async verifyReceipt(receipt: SignedReceipt | HealthReceipt): Promise<void> {
     // Dynamic import so @headlessoracle/verify is an optional peer dep.
-    let verify: (r: unknown, opts?: unknown) => Promise<{ valid: boolean; reason?: string }>
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let verify: (r: any, opts?: any) => Promise<{ valid: boolean; reason?: string }>
     try {
       const mod = await import('@headlessoracle/verify')
       verify = mod.verify

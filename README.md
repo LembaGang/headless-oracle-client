@@ -1,6 +1,8 @@
 # @headlessoracle/client
 
-TypeScript client for [Headless Oracle V5](https://headlessoracle.com) — cryptographically signed market status receipts for AI agents and trading automation.
+Stop trading blind. Verify exchange status before every order with a cryptographically signed receipt that expires in 60 seconds.
+
+TypeScript client for [Headless Oracle V5](https://headlessoracle.com) — typed wrappers for all endpoints, optional built-in signature verification, zero ambiguity about market state.
 
 ## Installation
 
